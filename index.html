@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yummilicious: fresh, hand-made comfort food. See our menu, opening hours and how to book a table.">
+  <title>Yummilicious | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <p>Yummilicious</p>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#hours">Opening Hours</a></li>
+        <li><a href="#booking">Book a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="hero">
+      <img class="hero-bg" src="images/hero-spread-1440.webp" srcset="images/hero-spread-800.webp 800w, images/hero-spread-1440.webp 1440w" sizes="100vw" width="1440" height="960" alt="" fetchpriority="high">
+      <h1>Taste the Joy at Yummilicious</h1>
+      <p>Fresh, hand-made comfort food, served with a smile.</p>
+      <a class="button" href="#booking">Book a Table</a>
+    </section>
+
+    <section id="about">
+      <div class="about-layout">
+        <div class="about-text">
+          <h2>About Us</h2>
+          <p>Yummilicious began as a family kitchen with one big idea: good food should feel like a celebration. Every dish is made from scratch with fresh, local ingredients.</p>
+        </div>
+        <figure class="about-photo">
+          <img src="images/about-biryani-960.webp" srcset="images/about-biryani-480.webp 480w, images/about-biryani-960.webp 960w" sizes="(max-width: 768px) 100vw, 480px" width="960" height="640" loading="lazy" alt="Biryani rice topped with crispy fried onions and fresh mint in a terracotta pot, served with a small cup of white yogurt dip">
+          <figcaption>Photo by ANOOF C on Unsplash</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="menu">
+      <h2>Menu Highlights</h2>
+
+      <div class="filters" role="group" aria-label="Filter the menu by category">
+        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-filter="starters" aria-pressed="false">Starters</button>
+        <button type="button" class="filter-btn" data-filter="mains" aria-pressed="false">Mains</button>
+        <button type="button" class="filter-btn" data-filter="desserts" aria-pressed="false">Desserts</button>
+        <button type="button" class="filter-btn" data-filter="drinks" aria-pressed="false">Drinks</button>
+      </div>
+
+      <ul class="menu-grid">
+        <li data-category="starters">
+          <h3>Chicken Seekh Kabab (4 Pieces)</h3>
+          <p>Minced chicken blended with fresh herbs and spices, grilled on skewers and served with mint chutney.</p>
+          <p class="price">Rs. 650</p>
+        </li>
+        <li data-category="starters">
+          <h3>Chicken Manchurian</h3>
+          <p>Crispy chicken pieces tossed in a tangy, spicy sauce with garlic and spring onions.</p>
+          <p class="price">Rs. 1,000</p>
+        </li>
+        <li data-category="mains">
+          <h3>Chicken Matka Biryani</h3>
+          <p>Slow-cooked chicken biryani sealed in a traditional matka.</p>
+          <p class="price">Rs. 950</p>
+        </li>
+        <li data-category="mains">
+          <h3>Chicken Karahi</h3>
+          <p>Tender chicken cooked in a wok with fresh tomatoes, green chillies, ginger and a blend of desi spices.</p>
+          <p class="price">Rs. 1,250</p>
+        </li>
+        <li data-category="mains">
+          <h3>Grilled Fish (Per Kg)</h3>
+          <p>Fresh fish marinated in lemon, garlic and spices, then grilled over charcoal until smoky and juicy. Served with chutney and salad.</p>
+          <p class="price">Rs. 1,400</p>
+        </li>
+        <li data-category="desserts">
+          <h3>Gulab Jamun (3 Pieces)</h3>
+          <p>Soft, golden milk dumplings soaked in warm cardamom syrup.</p>
+          <p class="price">Rs. 200</p>
+        </li>
+        <li data-category="drinks">
+          <h3>Matka Tea</h3>
+          <p>Traditional tea served in a clay pot for a rich aroma.</p>
+          <p class="price">Rs. 200</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="hours">
+      <h2>Opening Hours</h2>
+      <ul>
+        <li>Monday to Friday: <span class="time">11:00 AM – 10:00 PM</span></li>
+        <li>Saturday: <span class="time">10:00 AM – 11:00 PM</span></li>
+        <li>Sunday: <span class="time">10:00 AM – 9:00 PM</span></li>
+      </ul>
+    </section>
+  </main>
+
+
+    <section id="booking">
+      <h2>Book a Table</h2>
+      <p>Planning a visit? Fill in the details below and reserve your table!</p>
+
+      <form id="booking-form" novalidate>
+
+        <div class="form-group">
+          <label for="customer-name">Your Name</label>
+          <input type="text" id="customer-name" name="name"
+                 placeholder="Enter your full name" required>
+          <small class="error-message" id="name-error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="customer-phone">Phone Number</label>
+          <input type="tel" id="customer-phone" name="phone"
+                 placeholder="e.g. 03001234567" required>
+          <small class="error-message" id="phone-error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="booking-date">Booking Date</label>
+          <input type="date" id="booking-date" name="date" required>
+          <small class="error-message" id="date-error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="guests">Number of Guests</label>
+          <input type="number" id="guests" name="guests"
+                 min="1" max="12" placeholder="1–12" required>
+          <small class="error-message" id="guests-error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="booking-note">Special Note (Optional)</label>
+          <textarea id="booking-note" name="note"
+                    placeholder="Any special requests?"></textarea>
+        </div>
+
+        <button type="submit" class="button">Confirm Booking</button>
+
+      </form>
+
+      <div id="booking-confirmation" hidden aria-live="polite"></div>
+    </section>
+
+  <footer id="contact">
+    <div class="footer-grid">
+      <div>
+        <h2>Yummilicious</h2>
+        <p>Fresh, hand-made comfort food, served with a smile.</p>
+      </div>
+
+      <div>
+        <h2>Contact</h2>
+        <address>
+          Shop 12, Saffron Lane<br>
+          Main Boulevard, Lahore, Pakistan<br>
+          <a href="tel:+923000000000">+92 300 0000000</a><br>
+          <a href="mailto:hello@yummilicious.example">hello@yummilicious.example</a>
+        </address>
+      </div>
+
+      <div>
+        <h2>Opening Hours</h2>
+        <ul>
+          <li>Monday to Friday: <span class="time">11:00 AM – 10:00 PM</span></li>
+          <li>Saturday: <span class="time">10:00 AM – 11:00 PM</span></li>
+          <li>Sunday: <span class="time">10:00 AM – 9:00 PM</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="credits">Photos: <a href="https://unsplash.com/photos/q9TtiGa5yJQ">Jhigu Bhoye</a> and <a href="https://unsplash.com/photos/tPI0nbTSMJY">ANOOF C</a> on Unsplash.</p>
+    <p class="copyright">&copy; 2026 Yummilicious. All rights reserved. Fictional restaurant created for a training project.</p>
+  </footer>
+
+</body>
+</html>
