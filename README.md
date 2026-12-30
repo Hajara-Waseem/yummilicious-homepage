@@ -1,7 +1,7 @@
 # Yummilicious
 
 A responsive homepage for Yummilicious, a fictional Pakistani restaurant,
-built with semantic HTML, CSS and a little JavaScript. Delivered in eight stages.
+built with semantic HTML, CSS and a little JavaScript. Delivered in nine stages.
 
 **Live site:** https://hajara-waseem.github.io/yummilicious-homepage/
 
@@ -19,6 +19,10 @@ built with semantic HTML, CSS and a little JavaScript. Delivered in eight stages
    navigation with visible focus and a skip link, compressed WebP photos, and a better
    page title and meta description.
 
+9. **Code review and cleanup:** the page looks and behaves exactly the same, but the code is tidier:
+   colours and sizes live in CSS variables, duplicate rules are merged, classes have clearer
+   names, and the JavaScript has named constants and comments.
+
 ## Page contents
 - Table booking section with name, phone, date, guest count and optional special note
 - Field-specific validation messages
@@ -33,6 +37,17 @@ built with semantic HTML, CSS and a little JavaScript. Delivered in eight stages
   the smaller file, `width`/`height` stop layout jumps, and the About photo uses `loading="lazy"`.
 - Page title and meta description rewritten to say what the site is and what visitors can do.
 - Photo credits (Unsplash): Jhigu Bhoye (hero) and ANOOF C (About), also shown in the page footer.
+
+## Code review and cleanup (Day 9)
+- Fixed a structure bug: the booking section is now inside `<main>`.
+- All colours and repeated sizes are CSS variables (no colour codes outside `:root`).
+- One mobile block and one tablet block instead of several; shared rules grouped together.
+- Renamed unclear classes: `.time` to `.time-range`, `.filters` to `.menu-filters`,
+  logo paragraph to `.site-logo`, and the submit button's ID styling to `.booking-submit`.
+- JavaScript: named constants (`MAX_GUESTS` and others), simpler `showError`, and comments
+  explaining the phone, date and security choices.
+- Checked with 20 before/after screenshots (no pixel differences) and a behaviour test.
+- Full list and before/after examples: `docs/Yummilicious Code Review Note.docx`.
 
 ## How the menu filter works
 - Each dish card has a `data-category` label and each button a `data-filter` label.
