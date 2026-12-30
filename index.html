@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Yummilicious: fresh, hand-made comfort food. See our menu, opening hours and how to book a table.">
-  <title>Yummilicious | Home</title>
+  <meta name="description" content="Yummilicious is a fictional Pakistani restaurant. Browse our menu in PKR, check opening hours and book a table online. Fresh, hand-made comfort food.">
+  <title>Yummilicious – Pakistani Comfort Food, Menu and Table Booking</title>
+  <meta property="og:title" content="Yummilicious – Pakistani Comfort Food, Menu and Table Booking">
+  <meta property="og:description" content="Yummilicious is a fictional Pakistani restaurant. Browse our menu in PKR, check opening hours and book a table online. Fresh, hand-made comfort food.">
+  <meta property="og:image" content="https://hajara-waseem.github.io/yummilicious-homepage/images/hero-spread-800.webp">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
@@ -12,7 +15,7 @@
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <header>
-    <p>Yummilicious</p>
+    <p class="site-logo">Yummilicious</p>
     <nav>
       <ul>
         <li><a href="#about">About</a></li>
@@ -47,7 +50,7 @@
     <section id="menu">
       <h2>Menu Highlights</h2>
 
-      <div class="filters" role="group" aria-label="Filter the menu by category">
+      <div class="menu-filters" role="group" aria-label="Filter the menu by category">
         <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
         <button type="button" class="filter-btn" data-filter="starters" aria-pressed="false">Starters</button>
         <button type="button" class="filter-btn" data-filter="mains" aria-pressed="false">Mains</button>
@@ -97,13 +100,11 @@
     <section id="hours">
       <h2>Opening Hours</h2>
       <ul>
-        <li>Monday to Friday: <span class="time">11:00 AM – 10:00 PM</span></li>
-        <li>Saturday: <span class="time">10:00 AM – 11:00 PM</span></li>
-        <li>Sunday: <span class="time">10:00 AM – 9:00 PM</span></li>
+        <li>Monday to Friday: <span class="time-range">11:00 AM – 10:00 PM</span></li>
+        <li>Saturday: <span class="time-range">10:00 AM – 11:00 PM</span></li>
+        <li>Sunday: <span class="time-range">10:00 AM – 9:00 PM</span></li>
       </ul>
     </section>
-  </main>
-
 
     <section id="booking">
       <h2>Book a Table</h2>
@@ -113,27 +114,27 @@
 
         <div class="form-group">
           <label for="customer-name">Your Name</label>
-          <input type="text" id="customer-name" name="name"
+          <input type="text" id="customer-name" aria-describedby="name-error" name="name"
                  placeholder="Enter your full name" required>
           <small class="error-message" id="name-error"></small>
         </div>
 
         <div class="form-group">
           <label for="customer-phone">Phone Number</label>
-          <input type="tel" id="customer-phone" name="phone"
+          <input type="tel" id="customer-phone" aria-describedby="phone-error" name="phone"
                  placeholder="e.g. 03001234567" required>
           <small class="error-message" id="phone-error"></small>
         </div>
 
         <div class="form-group">
           <label for="booking-date">Booking Date</label>
-          <input type="date" id="booking-date" name="date" required>
+          <input type="date" id="booking-date" aria-describedby="date-error" name="date" required>
           <small class="error-message" id="date-error"></small>
         </div>
 
         <div class="form-group">
           <label for="guests">Number of Guests</label>
-          <input type="number" id="guests" name="guests"
+          <input type="number" id="guests" aria-describedby="guests-error" name="guests"
                  min="1" max="12" placeholder="1–12" required>
           <small class="error-message" id="guests-error"></small>
         </div>
@@ -144,12 +145,13 @@
                     placeholder="Any special requests?"></textarea>
         </div>
 
-        <button type="submit" class="button">Confirm Booking</button>
+        <button type="submit" class="button booking-submit">Confirm Booking</button>
 
       </form>
 
       <div id="booking-confirmation" hidden aria-live="polite"></div>
     </section>
+  </main>
 
   <footer id="contact">
     <div class="footer-grid">
@@ -171,9 +173,9 @@
       <div>
         <h2>Opening Hours</h2>
         <ul>
-          <li>Monday to Friday: <span class="time">11:00 AM – 10:00 PM</span></li>
-          <li>Saturday: <span class="time">10:00 AM – 11:00 PM</span></li>
-          <li>Sunday: <span class="time">10:00 AM – 9:00 PM</span></li>
+          <li>Monday to Friday: <span class="time-range">11:00 AM – 10:00 PM</span></li>
+          <li>Saturday: <span class="time-range">10:00 AM – 11:00 PM</span></li>
+          <li>Sunday: <span class="time-range">10:00 AM – 9:00 PM</span></li>
         </ul>
       </div>
     </div>
