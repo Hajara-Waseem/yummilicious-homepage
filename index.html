@@ -8,6 +8,7 @@
   <meta property="og:title" content="Yummilicious – Pakistani Comfort Food, Menu and Table Booking">
   <meta property="og:description" content="Yummilicious is a fictional Pakistani restaurant. Browse our menu in PKR, check opening hours and book a table online. Fresh, hand-made comfort food.">
   <meta property="og:image" content="https://hajara-waseem.github.io/yummilicious-homepage/images/hero-spread-800.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2032%2032%27%3E%3Crect%20width=%2732%27%20height=%2732%27%20rx=%277%27%20fill=%27%23B5391B%27/%3E%3Ctext%20x=%2716%27%20y=%2723%27%20font-size=%2720%27%20font-weight=%27700%27%20text-anchor=%27middle%27%20fill=%27%23fff%27%20font-family=%27Arial%27%3EY%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
@@ -114,14 +115,14 @@
 
         <div class="form-group">
           <label for="customer-name">Your Name</label>
-          <input type="text" id="customer-name" aria-describedby="name-error" name="name"
+          <input type="text" id="customer-name" aria-describedby="name-error" name="name" maxlength="60" autocomplete="name"
                  placeholder="Enter your full name" required>
           <small class="error-message" id="name-error"></small>
         </div>
 
         <div class="form-group">
           <label for="customer-phone">Phone Number</label>
-          <input type="tel" id="customer-phone" aria-describedby="phone-error" name="phone"
+          <input type="tel" id="customer-phone" aria-describedby="phone-error" name="phone" autocomplete="tel"
                  placeholder="e.g. 03001234567" required>
           <small class="error-message" id="phone-error"></small>
         </div>
@@ -172,10 +173,9 @@
 
       <div>
         <h2>Opening Hours</h2>
-        <ul>
-          <li>Monday to Friday: <span class="time-range">11:00 AM – 10:00 PM</span></li>
-          <li>Saturday: <span class="time-range">10:00 AM – 11:00 PM</span></li>
-          <li>Sunday: <span class="time-range">10:00 AM – 9:00 PM</span></li>
+        <!-- Filled from the Hours section by js/main.js; the link is the fallback without JavaScript -->
+        <ul id="footer-hours">
+          <li><a href="#hours">See opening hours</a></li>
         </ul>
       </div>
     </div>
