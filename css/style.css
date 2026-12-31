@@ -399,6 +399,11 @@ footer p {
   color: var(--color-success-text);
 }
 
+/* Keep the line breaks in the summary (name, phone, date, guests, note on their own lines) */
+#booking-confirmation p {
+  white-space: pre-line;
+}
+
 
 /* ---------- Footer ---------- */
 footer {
@@ -489,6 +494,13 @@ footer a:focus-visible {
 
   .about-layout {
     grid-template-columns: 1fr;   /* photo moves under the text */
+  }
+
+  /* Footer links stand alone on their own lines, so give them a finger-sized target */
+  footer address a,
+  .credits a {
+    display: inline-block;
+    line-height: var(--tap-target);
   }
 }
 
